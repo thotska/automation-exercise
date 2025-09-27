@@ -1,6 +1,5 @@
 import { Locator, Page } from "@playwright/test"
 
-
  export class CreateNewAccountPage{
     selectTitleMrs() {
         throw new Error('Method not implemented.')

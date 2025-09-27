@@ -1,6 +1,5 @@
 import{ expect, Page, Locator }  from "@playwright/test"
 
-
 export class AccountDeletedVerificationPage{
 
    accountDeletedTextLocator: Locator
