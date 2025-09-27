@@ -16,15 +16,12 @@ export class SignupLoginPage {
     async verifyNewUserSignupTextVisibility(): Promise<void> {  
         await this.newUserSignupTextLocator.isVisible()
     }
-
     async enterName(name: string): Promise<void> {
         await this.nameInputFieldLocator.fill(name)
     }
-
     async enterEmail(email: string): Promise<void> {
         await this.emailInputFieldLocator.fill(email)
     }
-
     async clickSignUpButton(): Promise<void> {
         await this.signUpButtonLocator.click()
     }}
