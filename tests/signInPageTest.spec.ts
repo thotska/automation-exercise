@@ -1,7 +1,6 @@
 import test from "@playwright/test"
 import { Homepage } from "../pages/homepage"
 import {SignupLoginPage} from "../pages/signInPage"
-
 test("Sign in page should display New User Signup text and allow user to enter name and email", async ({ page }) => {
     let homepage = new Homepage(page)
     let signInPage = new SignupLoginPage(page)

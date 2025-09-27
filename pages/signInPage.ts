@@ -1,5 +1,4 @@
 import { Locator, Page } from "@playwright/test"
-
 export class SignupLoginPage {
 
     newUserSignupTextLocator: Locator

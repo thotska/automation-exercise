@@ -1,5 +1,4 @@
 import { Locator, Page, expect }  from "@playwright/test"
-
 export class CreateNewAccountPage {
     enterAccountInformationTextLocator: Locator
     titleMrCheckBoxLocator: Locator

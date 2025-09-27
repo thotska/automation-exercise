@@ -1,5 +1,4 @@
 import { expect, Locator, Page } from "@playwright/test"
-
 export class Homepage {
     verifyLoggedInAsUsernameTextVisibility(arg0: string) {
         throw new Error('Method not implemented.')

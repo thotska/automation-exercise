@@ -3,7 +3,6 @@ import { Homepage } from '../pages/homepage'
 import {SignupLoginPage} from '../pages/signInPage'
 import {CreateNewAccountPage} from '../pages/createNewAccountPage'
 import {CreateNewAccountPage as AccountCreatedVerificationPage} from '../pages/accountCreatedVerificationPage'
-
 test('Account Created Verification Page should display name and delete account button: user is able to delete account', async ({ page }) => {
     let homepage = new Homepage(page)
     let signInPage = new SignupLoginPage(page)
